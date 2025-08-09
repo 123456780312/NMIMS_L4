@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Change Text Example</title>
+</head>
+<body>  
+    </script>
+
+    <button onclick="changeBackground()">Change Background Color</button>
+
+    <script>
+    // Function to change background color
+    function changeBackground() {
+        document.body.style.backgroundColor = "lightblue";
+    }
+    </script>
+    <script>
+        function changeText() {
+            document.getElementById("changeText").innerHTML = "Hello, World 2!";
+        }
+
+        //Functions Javascript
+        //createElement()
+        //getElementById()
+        //addEventListener()
+        //querySelector()
+        //querySelectorAll()
+        //appendChild()
+
+        const para= document.createElement("p");
+        para.innerHTML = "Hello World";
+        para.id = "changeText"
+
+        const button = document.createElement("button");
+        button.innerHTML = "Change Text";
+        button.id = "changeButton";
+
+        button.addEventListener("click", function() {
+            changeText();
+        });
+
+        document.body.appendChild(para);
+        document.body.appendChild(button);
+
+    </script>
+    </html>
+
+</body>
+</html>
